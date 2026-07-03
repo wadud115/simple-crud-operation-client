@@ -37,8 +37,8 @@ const UserTable = ({users ,  deleteUserAction})=> {
                 </Link>
 
 
-                <Link href={`/users/${user._id}`}>
-                <Button variant="outline">Outline</Button>
+                <Link href={`/users/${user._id}/edit`}>
+                <Button variant="outline">edit</Button>
                 </Link>
 
 

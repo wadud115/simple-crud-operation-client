@@ -7,7 +7,7 @@ const AddUser = ({createUserAction})=> {
   return (
     <div>
     <Modal>
-      <Button variant="secondary">Add user model</Button>
+      <Button variant="secondary" > + Add new user</Button>
       <Modal.Backdrop>
         <Modal.Container placement="auto">
           <Modal.Dialog className="sm:max-w-md">
@@ -40,7 +40,7 @@ const AddUser = ({createUserAction})=> {
               <Button slot="close" variant="secondary">
                 Cancel
               </Button>
-              <Button type="submit" >Add user</Button>
+              <Button  type="submit" >Add user</Button>
             </Modal.Footer>
                  
                 </form>
